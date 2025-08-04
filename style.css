@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #1f2532;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background-color: #2e3545;
+  width: 700px;
+  height: 400px;
+  border-radius: 20px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+.card-left {
+  flex: 1;
+  background: #ff6633;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  clip-path: circle(75% at 30% 50%);
+}
+
+.card-left img {
+  width: 300px;
+  transform: rotate(-20degi);
+  /* padding-right: -30px; */
+}
+
+.card-right {
+  flex: 1;
+  padding: 40px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.brand {
+  font-size: 20px;
+  color: #ff6633;
+  font-weight: 600;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.collection {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.price {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.price s {
+  color: #888;
+  margin-left: 10px;
+  font-size: 16px;
+}
+
+.sizes, .colors {
+  margin-top: 20px;
+}
+
+.sizes span, .colors span {
+  margin-right: 10px;
+  background-color: #444;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sizes span:hover, .colors span:hover {
+  background-color: #ff6633;
+}
+
+.colors span {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: inline-block;
+  padding: 0;
+}
+
+.colors .black { background-color: #000; }
+.colors .yellow { background-color: #ffcc00; }
+.colors .blue { background-color: #00bfff; }
+
+.actions {
+  margin-top: 30px;
+}
+
+.actions button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  margin-right: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.buy-now {
+  background-color: #ff6633;
+  color: #fff;
+}
+
+.add-cart {
+  background-color: #fff;
+  color: #2e3545;
+}
+
+.buy-now:hover {
+  background-color: #e65c2f;
+}
+
+.add-cart:hover {
+  background-color: #ddd;
+}
